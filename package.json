@@ -1,0 +1,30 @@
+{
+  "name": "forge-cli",
+  "version": "0.1.0",
+  "description": "A local, agentic coding assistant. Talks to Ollama. Edits files, runs shells, follows FORGE.md.",
+  "bin": {
+    "forge": "bin/forge.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node bin/forge.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "ollama",
+    "cli",
+    "coding-assistant",
+    "local-llm"
+  ],
+  "author": "caroline0475",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/caroline0475/forge.git"
+  }
+}

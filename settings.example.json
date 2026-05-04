@@ -1,0 +1,21 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "ollamaHost": "http://localhost:11434",
+  "contextLength": 32768,
+  "temperature": 0.2,
+  "maxTurns": 25,
+  "permissions": {
+    "autoAllow": ["read", "glob", "grep", "todo"],
+    "alwaysAsk": ["write", "edit", "shell"]
+  },
+  "shell": {
+    "executable": "powershell",
+    "timeoutMs": 120000
+  },
+  "hooks": {
+    "preToolUse": [],
+    "postToolUse": [],
+    "userPromptSubmit": [],
+    "stop": []
+  }
+}
